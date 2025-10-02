@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Hev Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="coffeebeans">
+
+<!-- HEADER -->
+<header>
+  <div class="header-left">
+    <button class="sidebar-btn" onclick="toggleSidebar()">
+      <span class="menu-icon">&#9776;</span>
+      <span class="menu-text">browse menu</span>
+    </button>
+  </div>
+
+  <div class="header-center">
+    <div class="logo">
+      <img src="logo.png">
+    </div>
+  </div>
+
+  <div class="header-right">
+    <nav class="headernav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+    </nav>
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<aside id="sidebar">
+  <div class="sidebar-header">
+    <h5 class="browse-title">Cafe Hev</h5>
+    <button class="close-btn" onclick="toggleSidebar()">✖</button>
+  </div>
+
+  <div class="sidebar-body">
+    <h5 class="menu-section">☕ Drinks</h5>
+    <a href="menu.html">All</a>
+    <a href="classics.html">Classics</a>
+    <a href="specialty.html">Specialty Drinks</a>
+    <a href="tea.html">Tea & Refreshers</a>
+
+    <h5 class="menu-section">🥐 Food</h5>
+    <a href="all food 1.html">All</a>
+    <a href="pastries.html">Pastries</a>
+    <a href="cakes.html">Cakes</a>
+    <a href="other.html">Other</a>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main-content">
+  <h1 class="prod-title">ALL FOOD</h1>
+
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="croissant.png">
+      <h2>Croissant</h2>
+      <p>₱120</p>
+    </div>
+
+     <div class="product">
+      <img src="cookie.png">
+      <h2>Chocolate Chip Cookie</h2>
+      <p>₱90</p>
+    </div>
+
+    <div class="product">
+      <img src="banoffee.png">
+      <h2>Banoffee Pie</h2>
+      <p>₱135</p>
+    </div>
+
+    <div class="product">
+      <img src="brownie.png">
+      <h2>Fudge Brownie</h2>
+      <p>₱155</p>
+    </div>
+
+    <div class="product">
+      <img src="scone.png">
+      <h2>Scone</h2>
+      <p>₱115</p>
+    </div>
+
+    <div class="product">
+      <img src="blueberry.png">
+      <h2>Blueberry Cheesecake</h2>
+      <p>₱160</p>
+    </div>
+
+    <div class="product">
+      <img src="chococake.png">
+      <h2>Chocolate Cake</h2>
+      <p>₱150</p>
+    </div>
+
+    <div class="product">
+      <img src="redvelvet.webp">
+      <h2>Red Velvet Cake</h2>
+      <p>₱160</p>
+    </div>
+
+    <div class="product">
+      <img src="strawberrycake.png">
+      <h2>Strawberry Shortcake</h2>
+      <p>₱170</p>
+    </div>
+
+  </div>
+
+  <div class="pagination">
+    <a href="all food 1.html">1</a>
+    <a href="all food 2.html">2</a>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-left">
+    <img src="logo.png">
+    <p>cafehev.com</p>
+  </div>
+
+  <div class="footer-center">
+    <div class="note-box">
+      <p><strong>NOTE:</strong></p>
+      <ul>
+        <li>Non-dairy milk (almond, oat, soy) and gluten-free options available upon request.</li>
+        <li>Specialty drinks add-ons may incur an extra fee.</li>
+        <li>Catering available for groups of 10 or more — please contact us in advance.</li>
+        <li>A deposit is required for orders over ₱3000.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-right">
+    <p><strong>Location</strong><br>
+      <a href="https://www.google.com/maps" target="_blank">
+      1080 P. Campos St, Sampaloc, Manila</a></p>
+    <p><strong>Contact Details</strong><br>
+      777-7777<br>
+      cafehev@gmail.com</p>
+  </div>
+</footer>
+
+<script>
+  function toggleSidebar() {
+    document.getElementById("sidebar").classList.toggle("active");
+  }
+</script>
+</body>
+</html>

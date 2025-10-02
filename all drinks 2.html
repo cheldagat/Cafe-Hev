@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Hev Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="coffeebeans">
+
+<!-- HEADER AND SIDEBAR -->
+<header>
+  <div class="header-left">
+    <button class="sidebar-btn" onclick="toggleSidebar()">
+      <span class="menu-icon">&#9776;</span>
+      <span class="menu-text">browse menu</span>
+    </button>
+  </div>
+
+  <div class="header-center">
+    <div class="logo">
+      <img src="logo.png" alt="Cafe Hev Logo">
+    </div>
+  </div>
+
+  <div class="header-right">
+    <nav class="headernav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+    </nav>
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<aside id="sidebar">
+  <div class="sidebar-header">
+    <h5 class="browse-title">Cafe Hev</h5>
+    <button class="close-btn" onclick="toggleSidebar()">✖</button>
+  </div>
+
+  <div class="sidebar-body">
+    <h5 class="menu-section">☕ Drinks</h5>
+    <a href="menu.html">All</a>
+    <a href="classics.html">Classics</a>
+    <a href="specialty.html">Specialty Drinks</a>
+    <a href="tea.html">Tea & Refreshers</a>
+
+    <h5 class="menu-section">🥐 Food</h5>
+    <a href="all food 1.html">All</a>
+    <a href="pastries.html">Pastries</a>
+    <a href="cakes.html">Cakes</a>
+    <a href="other.html">Other</a>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main-content">
+  <h1 class="prod-title">ALL DRINKS</h1>
+
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="dirtymatcha.png" alt="Dirty Matcha">
+      <h2>Dirty Matcha</h2>
+      <p>₱170</p>
+    </div>
+
+    <div class="product">
+      <img src="matcha.png" alt="Matcha Latte">
+      <h2>Matcha Latte</h2>
+      <p>₱180</p>
+    </div>
+
+    <div class="product">
+      <img src="strawberrymatcha.png" alt="Strawberry Matcha">
+      <h2>Strawberry Matcha</h2>
+      <p>₱180</p>
+    </div>
+
+    <div class="product">
+      <img src="choco.png" alt="Iced Choco">
+      <h2>Iced Choco</h2>
+      <p>₱160</p>
+    </div>
+
+    <div class="product">
+      <img src="cereal.png" alt="Cereal Latte">
+      <h2>Cereal Latte</h2>
+      <p>₱175</p>
+    </div>
+
+     <div class="product">
+      <img src="honey.png" alt="Honey Lemon">
+      <h2>Honey Lemon</h2>
+      <p>₱130</p>
+    </div>
+
+    <div class="product">
+      <img src="thai.png" alt="Thai Iced Tea">
+      <h2>Thai Iced Tea</h2>
+      <p>₱120</p>
+    </div>
+
+    <div class="product">
+      <img src="apple.png" alt="Green Apple">
+      <h2>Green Apple</h2>
+      <p>₱110</p>
+    </div>
+
+    <div class="product">
+      <img src="mango.png" alt="Mango Hibiscus">
+      <h2>Mango Hibiscus</h2>
+      <p>₱140</p>
+    </div>
+
+  </div>
+
+  <div class="pagination">
+    <a href="menu.html">1</a>
+    <a href="all drinks 2.html">2</a>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-left">
+    <img src="logo.png">
+    <p>cafehev.com</p>
+  </div>
+
+  <div class="footer-center">
+    <div class="note-box">
+      <p><strong>NOTE:</strong></p>
+      <ul>
+        <li>Non-dairy milk (almond, oat, soy) and gluten-free options available upon request.</li>
+        <li>Specialty drinks add-ons may incur an extra fee.</li>
+        <li>Catering available for groups of 10 or more — please contact us in advance.</li>
+        <li>A deposit is required for orders over ₱3000.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-right">
+    <p><strong>Location</strong><br>
+      <a href="https://www.google.com/maps" target="_blank">
+      1080 P. Campos St, Sampaloc, Manila</a></p>
+    <p><strong>Contact Details</strong><br>
+      777-7777<br>
+      cafehev@gmail.com</p>
+  </div>
+</footer>
+
+<script>
+  function toggleSidebar() {
+    document.getElementById("sidebar").classList.toggle("active");
+  }
+</script>
+</body>
+</html>

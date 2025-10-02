@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet"
+  />
+  <link href="https://fonts.cdnfonts.com/css/super-funky" rel="stylesheet" />
+
+  <title>Cafe Hev</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      background: #fef9e6;
+      color: #333;
+    }
+
+    
+    header {
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: #6fcB9F;
+      padding: 10px 20px;
+      box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.3);
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 1px;
+      font-family: "Super Funky", cursive;
+      color: #ff7936;
+      text-shadow: -3px -3px 0 #fee189, 3px -3px 0 #fee189,
+        -3px 3px 0 #fee189, 3px 3px 0 #fee189;
+    }
+
+    .headernav {
+      display: flex;
+      gap: 10px;
+      position: absolute;
+      right: 55px;
+    }
+
+    .headernav a {
+      color: #ff7936;
+      font-weight: bold;
+      font-family: "Inter", sans-serif;
+      text-decoration: none;
+      background-color: #ffe28a;
+      padding: 6px;
+      border-radius: 5px;
+      box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.336);
+    }
+
+    .headernav a:hover {
+      background-color: #ff7936;
+      color: #ffe28a;
+      box-shadow: 0 0 10px #ff7936;
+      transition: 0.3s;
+    }
+
+
+    @media (max-width: 768px) {
+      header {
+        justify-content: space-between;
+      }
+      header h1 {
+        font-size: 2.2rem;
+        margin-left: 10px;
+      }
+      .headernav {
+        position: static;
+        margin-right: 10px;
+      }
+    }
+
+    section {
+      padding: 6rem 1.5rem;
+      text-align: center;
+    }
+
+    .intro {
+      padding: 0;
+    }
+
+    .intro img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+
+    .event {
+      padding: 0;
+      background-color: #fffeb3e5;
+      background-image: url("bean.png");
+    }
+
+    .slider {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .slides {
+      display: flex;
+      width: 300vw; 
+      animation: slide 12s infinite;
+    }
+
+    .slides img {
+      width: 100vw;
+      height: auto;
+      object-fit: cover;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    @keyframes slide {
+      0%   { transform: translateX(0); }
+      30%  { transform: translateX(0); }
+      35%  { transform: translateX(-100vw); }
+      65%  { transform: translateX(-100vw); }
+      70%  { transform: translateX(-200vw); }
+      95%  { transform: translateX(-200vw); }
+      100% { transform: translateX(0); }
+    }
+
+    .event p {
+      max-width: 650px;
+      margin: 1.5rem auto 0 auto;
+      font-size: 2rem;
+      line-height: 1.6;
+      font-family: "Super Funky", cursive;
+      color: #FF7936;
+      -webkit-text-stroke: 1px #666547; 
+      text-stroke: 1px #666547;
+    }
+
+  
+    .spot {
+      background: #ff7936;
+      color: #fff;
+      padding: 6rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .spot-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .spot h2 {
+      font-family: "Super Funky";
+      font-size: 2.5rem;
+      color: #fee189;
+      text-shadow: -2px -2px 0 #666547, 2px -2px 0 #666547,
+        -2px 2px 0 #666547, 2px 2px 0 #666547;
+      text-align: center;
+    }
+
+    .map-card {
+      background: #ffe28a;
+      border-radius: 20px;
+      width: 95%;
+      max-width: 1100px;
+      padding: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .map-left,
+    .map-right {
+      flex: 1 1 45%;
+      max-width: 500px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+      display: flex;
+      align-items: stretch;
+    }
+
+    .map-left img,
+    .map-right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+    }
+
+    
+    footer {
+      background-color: #6FCB9F;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      font-family: 'Inter';
+    }
+
+    .footer-left img {
+      height: 120px;
+      display: block;
+      padding-left: 10px;
+    }
+
+    .footer-left p{
+      color: #666547;
+      font-family: 'Super Funky';
+      margin-top: 5px; 
+      margin-bottom: 0;  
+      line-height: 1;  
+    }
+
+    .footer-right a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    .footer-right a:hover {
+      color: #FF7936;
+    }
+
+    .tag{
+      padding-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CAFE HEV</h1>
+    <div class="headernav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+    </div>
+  </header>
+
+  <section class="intro">
+    <img src="welcome.jpeg" alt="Cafe Hev Banner" />
+  </section>
+
+
+  <section class="event">
+    <div class="slider">
+      <div class="slides">
+        <img src="1.png" alt="Cafe Hev Matcha" />
+        <img src="2.png" alt="Cafe Hev Event 2" />
+        <img src="3.png" alt="Cafe Hev Event 3" />
+      </div>
+    </div>
+    <p class="tag">Which Matcha flavor are you excited to try next?</p>
+  </section>
+
+  <section class="spot">
+    <div class="spot-header">
+      <h2>Where to Spot Us?</h2>
+    </div>
+    <div class="map-card">
+      <div class="map-left">
+        <a
+          href="https://www.google.com/maps/place/1080+Padre+Campa+St,+Sampaloc,+Manila,+1015+Metro+Manila"
+          target="_blank"
+        ><img src="map.jpeg" alt="Cafe Hev Location Map" /></a>
+      </div>
+      <div class="map-right">
+        <img src="cafehev.jpg" alt="Cafe Hev Info" />
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer>
+    <div class="footer-left">
+      <img src="logo.png" alt="Cafe Hev Logo" />
+      <p>cafehev.com</p>
+    </div>
+
+    <div class="footer-center"></div>
+
+    <div class="footer-right">
+      <p>
+        <strong>Location</strong><br />
+        <a href="https://www.google.com/maps/place/1080+Padre+Campa+St,+Sampaloc,+Manila,+1015+Metro+Manila" target="_blank">
+          1080 P. Campos St, Sampaloc, Manila
+        </a>
+      </p>
+      <p>
+        <strong>Contact Details</strong><br />
+        777-7777<br />
+        cafehev@gmail.com
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
